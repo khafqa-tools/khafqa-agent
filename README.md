@@ -33,6 +33,8 @@
 - `kit_task`: مهام جاهزة من أدوات خفقة.
 
 ### التحميل والتشغيل
+> **الملفات هتتنزل قريبًا.** بنراجع النسخة الجديدة (2.4.6) قبل ما ننزّلها في صفحة Releases.
+
 1. من صفحة **Releases** حمّل ملف جهازك: `KhafqaAgent-2.4.4-win.zip` للويندوز أو `KhafqaAgent-2.4.4-mac-arm64-signed.zip` للماك (Apple Silicon).
 2. تأكد من الملف بمقارنة SHA256 مع `SHA256.txt`.
 3. فك الضغط وشغّل التطبيق بدبل كليك.
@@ -65,6 +67,8 @@ Try our tools on [khafqa.com](https://khafqa.com) and [techtopapp.com](https://t
 - **Site profile and tasks:** `site_profile_get`, `site_profile_save`, `site_profile_note`, `kit_task`.
 
 ### Download and run
+> **Downloads coming soon.** We are checking the new build (2.4.6) before it goes on the Releases page.
+
 
 1. Open **Releases** and download `KhafqaAgent-2.4.4-win.zip` (Windows x64) or `KhafqaAgent-2.4.4-mac-arm64-signed.zip` (Mac, Apple Silicon).
 2. Check the SHA256 against `SHA256.txt`.
