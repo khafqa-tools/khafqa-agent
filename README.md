@@ -1,5 +1,7 @@
 # خفقة إيجنت | Khafqa Agent
 
+🌐 **[khafqa.com](https://khafqa.com)** | [الخدمات / Services](https://khafqa.com/services/) | [techtopapp.com](https://techtopapp.com)
+
 **[العربية](#العربية) | [English](#english)**
 
 ## العربية
